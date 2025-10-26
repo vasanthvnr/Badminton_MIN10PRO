@@ -1,0 +1,121 @@
+.register-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100dvh;
+    background-image: url("https://backyardsidekick.com/wp-content/uploads/2022/06/white-badminton-shuttlecock-and-racket-720x405.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+}
+
+.register-card {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 40px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 620px;
+    color: white;
+}
+
+.register-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.register-form label {
+    margin-bottom: 6px;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.register-form input[type="email"],
+.register-form input[type="password"],
+.register-form input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    border: 2px solid #ccc;
+    background-color: transparent;
+    color: white;
+    font-size: 14px;
+}
+
+.register-form input.valid {
+    border-color: limegreen;
+}
+
+.register-form input.invalid {
+    border-color: red;
+}
+
+.input-with-icon {
+    position: relative;
+}
+
+.eye-icon {
+    position: absolute;
+    top: 33%;
+    right: 10px;
+    transform: translateY(-50%);
+    color: white;
+    cursor: pointer;
+}
+
+.error-message {
+    color: red;
+    background-color: #fff0f0;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.terms-label {
+    display: flex;
+    font-size: 13px;
+    color: #ccc;
+    margin: 10px 0 20px;
+}
+
+.terms-label input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+.terms-label a {
+    color: orange;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.terms-forgot a {
+    color: orange;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.submit-btn {
+    margin-top: 10px;
+    background-color: orange;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: darkorange;
+}

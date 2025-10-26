@@ -1,0 +1,160 @@
+.SinglesMultiFeedProgram {
+    background-color: black;
+    padding: 20px 0;
+}
+
+.SinglesMultiFeedProgram h1 {
+    padding-top: 20px;
+    font-size: 50px;
+    color: orangered;
+    text-align: center;
+    font-style: italic;
+
+}
+
+.SinglesMultiFeedProgram-main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 50px;
+    gap: 40px;
+    padding: 100px 0px;
+}
+
+.SinglesMultiFeedProgram-img img {
+    width: 550px;
+    height: auto;
+}
+
+.SinglesMultiFeedProgram-text {
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.SinglesMultiFeedProgram-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.SinglesMultiFeedProgram-section h1 {
+    font-size: 35px;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+.SinglesMultiFeedProgram-section p {
+    color: white;
+    font-style: italic;
+    font-size: 20px;
+}
+
+.SinglesMultiFeedProgram-section button {
+    width: 200px;
+    font-size: 20px;
+    padding: 10px;
+    border: none;
+    color: rgba(255, 255, 255, 0.8);
+    background-color: rgba(120, 120, 120, 0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.SinglesMultiFeedProgram-section button:hover {
+    color: black;
+    background-color: white;
+}
+
+.SinglesMultiFeedProgram-text ul {
+    padding: 0 20px;
+}
+
+.SinglesMultiFeedProgram-text p {
+    color: white;
+    font-style: italic;
+    text-align: center;
+}
+
+.SinglesMultiFeedProgram-text li {
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+#dot {
+    font-size: 25px;
+    margin-right: 10px;
+    color: orangered;
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 1024px) {
+    .SinglesMultiFeedProgram h1 {
+        font-size: 36px;
+    }
+
+    .SinglesMultiFeedProgram-text {
+        max-width: 90%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .SinglesMultiFeedProgram h1 {
+        font-size: 30px;
+        padding-top: 10px;
+    }
+
+    .SinglesMultiFeedProgram-section h1 {
+        font-size: 28px;
+    }
+
+    .SinglesMultiFeedProgram-main {
+        padding: 0 20px;
+    }
+
+    .SinglesMultiFeedProgram-section button {
+        width: 180px;
+        font-size: 18px;
+    }
+
+    .SinglesMultiFeedProgram-text p {
+        font-size: 16px;
+    }
+
+    .SinglesMultiFeedProgram-text ul {
+        padding: 0;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .SinglesMultiFeedProgram-section h1 {
+        display: none;
+    }
+    .SinglesMultiFeedProgram-img img {
+        width: 250px;
+        height: auto;
+    }
+    .SinglesMultiFeedProgram-main {
+        padding: 50px 0px;
+    }
+
+    .SinglesMultiFeedProgram-text {
+        margin-top: 0;
+    }
+
+    .SinglesMultiFeedProgram-text p {
+        font-size: 14px;
+        text-align: justify;
+    }
+
+    #dot {
+        font-size: 20px;
+    }
+}

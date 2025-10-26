@@ -1,0 +1,68 @@
+/* Base Styling */
+.insta {
+    background-color: black;
+    padding: clamp(1rem, 4vw, 4rem);
+}
+
+.insta h1,
+.youtube-main h1 {
+    color: orangered;
+    font-style: italic;
+    text-align: center;
+    font-size: clamp(1.8rem, 5vw, 3rem);
+    margin-bottom: 30px;
+}
+
+/* Responsive Video Grid */
+.insta-main {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    justify-items: center;
+}
+
+/* Video Styling */
+video {
+    width: 450px;
+    outline: none;
+}
+
+/* YouTube Section */
+.youtube {
+    margin-top: 40px;
+}
+
+.youtube-main {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    column-gap: 60px;
+    row-gap: 30px;
+}
+
+/* Responsive YouTube Embed */
+.youtube iframe {
+    width: 100%;
+    max-width: 560px;
+    aspect-ratio: 16 / 9;
+    border: none;
+}
+
+/* Media Query for Small Screens */
+@media screen and (max-width: 600px) {
+    .youtube-main {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    video {
+        max-width: 100%;
+    }
+
+    .youtube-main h1,
+    .insta h1 {
+        font-size: 24px;
+        padding: 0 10px;
+    }
+}

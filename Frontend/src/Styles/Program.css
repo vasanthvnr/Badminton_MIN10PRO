@@ -1,0 +1,143 @@
+/* Program Title */
+.program-text {
+    color: orangered;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.877);
+    padding: 30px 20px;
+    font-size: 28px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* Program Cards Layout */
+.program-card {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: black;
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+/* Each Card */
+.card-main {
+    width: 280px;
+    height: 100%;
+    border-radius: 10px;
+    padding: 20px;
+    transition: transform 0.3s ease;
+}
+.card-main:hover {
+    transform: scale(1.03);
+}
+
+.card-main .img img {
+    display: block;
+    margin: 0 auto 15px auto;
+    width: 200px;
+    height: auto;
+}
+
+.card-main .text p {
+    color: rgba(255, 255, 255, 0.8);
+    text-align: center;
+    font-style: italic;
+}
+
+/* Bottom Section */
+.section-main {
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.section-img img {
+    width: 450px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.section-text {
+    max-width: 900px;
+    text-align: justify;
+}
+
+.section-text h1 {
+    color: orangered;
+    font-style: italic;
+}
+
+.section-text p {
+    color: white;
+    font-style: italic;
+    font-size: 22px;
+    margin: 15px 0;
+}
+
+.section-button {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.section-button button {
+    width: 280px;
+    font-size: 18px;
+    padding: 10px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid orangered;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.section-button button:hover {
+    background-color: orangered;
+    color: black;
+}
+
+/* Tablet View */
+@media screen and (max-width: 1300px) {
+    .section-img {
+        display: none;
+    }
+
+    .section-text p {
+        font-size: 18px;
+        width: auto;
+        padding: 0 20px;
+    }
+
+    .section-text h1 {
+        font-size: 22px;
+    }
+
+    .section-button button {
+        width: 220px;
+    }
+}
+
+/* Mobile View */
+@media screen and (max-width: 640px) {
+    .program-text {
+        font-size: 16px;
+    }
+
+    .section-text p {
+        font-size: 16px;
+    }
+
+    .section-button button {
+        width: 200px;
+        font-size: 16px;
+    }
+
+    .card-main .img img {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
